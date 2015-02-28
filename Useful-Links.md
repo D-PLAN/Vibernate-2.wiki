@@ -4,3 +4,6 @@ Material UI/UX Design
 
 Material Design Implementation
 - https://developer.android.com/training/material/get-started.html
+
+Android Design Collection  
+- http://androidniceties.tumblr.com/
