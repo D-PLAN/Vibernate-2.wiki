@@ -1,6 +1,3 @@
-## Support Libraries used : AppCompat v7, CardView v7  
-
-
 1) Import support library directory as a module/project  (under android sdk support directory)  
 
 2) Change sdk to android api v21, if needed (eg. AppCompat)
